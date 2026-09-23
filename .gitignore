@@ -1,0 +1,11 @@
+# Salesforce CLI state — machine-local, keyed to a specific org.
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# Node tooling for the offline checks.
+node_modules/
+
+.DS_Store
+*.log
