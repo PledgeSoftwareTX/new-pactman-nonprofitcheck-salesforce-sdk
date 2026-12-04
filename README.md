@@ -55,6 +55,8 @@ your org already has and the deploy would simply fail.
 
 ## Quickstart
 
+[Migrate an Apex GuideStar charity check to Pactman](https://pactman.org/blog/16558/migrate-an-apex-guidestar-charity-check-to-pactman/)
+
 ```apex
 PactmanClient client = new PactmanClient();
 PactmanSingleCheckResult result = client.nonprofits.check('41-1787097');
