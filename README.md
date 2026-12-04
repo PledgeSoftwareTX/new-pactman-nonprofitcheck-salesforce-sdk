@@ -55,8 +55,6 @@ your org already has and the deploy would simply fail.
 
 ## Quickstart
 
-[Migrate an Apex GuideStar charity check to Pactman](https://pactman.org/blog/16558/migrate-an-apex-guidestar-charity-check-to-pactman/)
-
 ```apex
 PactmanClient client = new PactmanClient();
 PactmanSingleCheckResult result = client.nonprofits.check('41-1787097');
@@ -279,6 +277,10 @@ The response contract in
 The Node SDK is upstream for it, so refreshing it is a manual step: copy
 `nodejs/src/response-contract.json` from the API SDKs repository over it and run
 `npm run check`.
+
+## Other links
+
+[Migrate an Apex GuideStar charity check to Pactman](https://pactman.org/blog/16558/migrate-an-apex-guidestar-charity-check-to-pactman/)
 
 ## License
 
